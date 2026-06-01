@@ -5,7 +5,7 @@ A modern, responsive weather dashboard that provides real-time weather informati
 ## 🔗 Project Links
 
 - **Live Demo**: Not deployed (run index.html locally)
-- **GitHub Repository**:[ https://github.com/raziuddin555/Weather-Forecast-Application](https://github.com/raziuddin555/Weather-Forecast-Application/edit/main/README.md)
+- **GitHub Repository**:[https://github.com/raziuddin555/Weather-Forecast-Application]
 
 ## ✨ Features
 
